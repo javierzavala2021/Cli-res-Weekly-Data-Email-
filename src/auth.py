@@ -11,6 +11,8 @@ def get_aws_token():
     username = os.getenv("EPLANT_USERNAME")
     password = os.getenv("EPLANT_PASSWORD")
     client_id = os.getenv("EPLANT_CLIENT_ID")
+    print(username)
+    print("------------------------")
 
     login_payload = {
         "AuthParameters": {
@@ -48,3 +50,6 @@ def get_aws_token():
     except Exception as e:
         print(f"❌ Connection or Execution Error: {e}")
         return None
+    
+if __name__=="__main__":
+    get_aws_token()
